@@ -215,7 +215,8 @@ class PantallaBienvenida:
         '¡Listo! Miau.',
     )
     GATOS = (('gris', 0.29, 0.78, 'normal'), ('naranja', 0.5, 1.0, 'feliz'), ('negro', 0.71, 0.78, 'normal'))
-    MS_POR_PASO = 420
+    MS_POR_PASO = 900       # tiempo entre mensaje y mensaje
+    MS_FINAL = 2200         # pausa con los tres gatitos felices antes de cerrar
 
     def __init__(self, root: tk.Tk, al_terminar: Callable[[], None], escala: float = 1.0):
         self.al_terminar = al_terminar
@@ -284,7 +285,8 @@ class PantallaBienvenida:
         if self.paso > n:
             self.terminar()
         else:
-            self.top.after(self.MS_POR_PASO, self._tick)
+            espera = self.MS_FINAL if self.paso == n else self.MS_POR_PASO
+            self.top.after(espera, self._tick)
 
     def terminar(self) -> None:
         if self.terminado:
