@@ -1,0 +1,18 @@
+# Python: archivos compilados y cachés que se generan al ejecutar
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Carpeta que crea el modo consola por defecto (python compilador_c.py archivo.c --cli)
+salida/
+
+# Entornos virtuales
+.venv/
+venv/
+
+# Editores y sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

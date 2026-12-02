@@ -1,4 +1,4 @@
-MINI COMPILADOR DE C (Python + tkinter)
+KING$ III COMPILER (Python + tkinter)
 
 Requisitos: Python 3.8 o superior. tkinter viene con el instalador de Python en Windows y macOS.
 En Linux: sudo apt install python3-tk
